@@ -4,7 +4,7 @@
 
 A web page offers several kinds of evidence. Its content describes things, its hyperlinks connect documents, and the operator’s event records describe how people use the site. The question you want to answer determines which evidence to collect. The way the site delivers that evidence determines which tool to use.
 
-[Web mining](#crawling-scraping-and-web-mining) · [Access and reuse](#access-and-reuse) · [Browser architecture](#from-an-http-response-to-a-browser-view) · [HTML and selectors](#html-selectors-and-discovery) · [Layout and reflow](#layout-and-reflow) · [Benefits and costs](#benefits-and-costs-of-web-mining) · [Tool choice](#choosing-a-tool) · [Repeatable pipelines](#an-architecture-for-a-recurring-job)
+[Web mining](#crawling-scraping-and-web-mining) · [Access and reuse](#access-and-reuse) · [IP blocking, VPNs and browsing behaviour](#ip-blocking-vpns-and-browsing-behaviour) · [Browser architecture](#from-an-http-response-to-a-browser-view) · [HTML and selectors](#html-selectors-and-discovery) · [Layout and reflow](#layout-and-reflow) · [Benefits and costs](#benefits-and-costs-of-web-mining) · [Tool choice](#choosing-a-tool) · [Repeatable pipelines](#an-architecture-for-a-recurring-job)
 
 ## Crawling, scraping and web mining
 
@@ -34,7 +34,21 @@ A **scraper** reads a document and extracts selected fields using rules for a re
 
 A public URL can serve a page without issuing an API key. That describes how the server delivers the page. For a project, assess **retrieving the page**, **retaining and processing the fields**, and **republishing the result** separately. The operator’s terms, the type of data, the collection purpose and the jurisdictions involved can affect each action differently.
 
-Operators can limit traffic, require authentication or block IP addresses. Respect crawler instructions and published rate limits. If the server refuses automated access, stop that collection and seek a permitted API, export or agreement. A VPN or a change in request timing supplies no permission to collect. A robots policy communicates crawler preferences. It does not grant a licence to copy or publish. [Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309)
+### IP blocking, VPNs and browsing behaviour
+
+| Concept | What happens at the website |
+|---|---|
+| **Public IP address and IP blocklist** | A website can record the public source IP address of an incoming connection. The operator can put that address on a blocklist and refuse further requests from it. Several people can share one public IP address. |
+| **VPN** | When a connection passes through a VPN, the website sees the VPN server’s public exit address. An IP-based rule therefore applies to that address. The operator’s access rules still apply to the person making the request. |
+| **Imitating human browsing** | Automated traffic can resemble a person clicking through pages. Request timing is one signal a website can use to estimate whether traffic is automated. Human-looking timing alone cannot establish who made a request. |
+
+[How a VPN routes traffic](https://protonvpn.com/blog/how-does-a-vpn-work) · [How websites detect automated traffic](https://developers.cloudflare.com/bots/concepts/bot-detection-engines/)
+
+**Classroom example.** Ten students run a permitted scraper from the university network. If they share one public IP and the provider counts requests per IP, their combined traffic can reach the limit even when each student sends only a few requests. A **429 Too Many Requests** response signals a rate limit. Pause collection and follow the provider’s published limit and any `Retry-After` instruction. [HTTP 429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429)
+
+### Access rules and reuse
+
+Operators may require authentication or refuse automated access. If access is refused, stop collection and use an approved API, export or agreement. Check crawler instructions in `robots.txt` and assess any licence needed for copying or publication separately. [Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309)
 
 | Jurisdiction | What to examine before collecting or publishing |
 |---|---|
