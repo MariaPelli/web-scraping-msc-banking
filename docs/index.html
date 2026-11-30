@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Budget · Web Scraping</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <span class="brand">Web Scraping</span
+        ><span class="source" id="mode">Catalogue &amp; exchange rates</span>
+      </div>
+    </header>
+    <main>
+      <h1>Book budget<span>.</span></h1>
+      <p class="intro">
+        Build a basket in pounds and see what it costs in Swiss francs.
+      </p>
+      <noscript
+        >Enable JavaScript to use the interactive budget calculator.</noscript
+      >
+      <div id="error" role="alert" hidden></div>
+      <div class="workspace" id="workspace" hidden>
+        <section class="catalogue" aria-labelledby="catalogue-title">
+          <div class="section-title">
+            <h2 id="catalogue-title">Catalogue</h2>
+            <span id="coverage"></span>
+          </div>
+          <div class="controls">
+            <label
+              >Minimum rating
+              <select id="rating">
+                <option value="1">Any rating</option>
+                <option value="2">2 stars</option>
+                <option value="3">3 stars</option>
+                <option value="4" selected>4 stars</option>
+                <option value="5">5 stars</option>
+              </select></label
+            >
+            <label class="fit"
+              ><input type="checkbox" id="fit" /> Only additions within
+              budget</label
+            >
+          </div>
+          <div class="book-head">
+            <span>Book / rating</span><span>GBP</span>
+          </div>
+          <div id="list"></div>
+          <p id="filter-note">
+            Filters affect the catalogue view. Your selected books stay in the
+            basket.
+          </p>
+        </section>
+        <section class="basket" aria-labelledby="basket-title">
+          <h2 id="basket-title">Your basket</h2>
+          <label class="budget-label"
+            >Budget in CHF
+            <input
+              id="budget"
+              type="number"
+              min="0"
+              step="0.01"
+              value="50.00"
+              inputmode="decimal"
+          /></label>
+          <div id="basket-lines"></div>
+          <button id="clear" type="button" class="clear">Clear basket</button>
+          <div class="subtotal">
+            <span>Subtotal in GBP</span><strong id="gbp"></strong>
+          </div>
+          <div class="checkout">
+            <span>Basket total</span><strong id="total"></strong>
+          </div>
+          <div class="meter" id="meter" role="img"><div id="bar"></div></div>
+          <p id="balance" aria-live="polite"></p>
+        </section>
+      </div>
+      <details id="evidence">
+        <summary>Sources and calculation</summary>
+        <p id="source-books"></p>
+        <ul id="source-lines"></ul>
+        <p id="source-fx"></p>
+        <p id="formula"></p>
+        <p>
+          Conversion uses the whole basket and rounds once to the nearest cent,
+          with half cents rounded up. Shipping and fees are excluded.
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

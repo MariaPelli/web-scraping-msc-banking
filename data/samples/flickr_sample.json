@@ -13,21 +13,21 @@
         {
           "id": "sample-001",
           "owner": "sample-owner-001",
-          "title": "Synthetic photo sample-001",
+          "title": "Synthetic example: Winterthur railway station",
           "ispublic": 1,
           "license": "0"
         },
         {
           "id": "sample-002",
           "owner": "sample-owner-002",
-          "title": "Synthetic photo sample-002",
+          "title": "Synthetic example: City library",
           "ispublic": 1,
           "license": "0"
         },
         {
           "id": "sample-003",
           "owner": "sample-owner-001",
-          "title": "Synthetic photo sample-003",
+          "title": "Synthetic example: Campus",
           "ispublic": 1,
           "license": "0"
         }

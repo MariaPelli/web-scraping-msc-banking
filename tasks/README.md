@@ -23,4 +23,4 @@ Keep your initial prompt, first output and source date. Inspect one claim indepe
 
 ---
 
-[Previous · CHF budget](../demos/budget-app/README.md) | [Next · Data concepts](../reference/data/README.md)
+[Previous · Demo 05 · CHF budget](../demos/05-budget-app/README.md) | [Next · Data concepts](../reference/data/README.md)

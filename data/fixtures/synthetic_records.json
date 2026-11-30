@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "description": "Synthetic reference records for the environment check.",
+  "records": [
+    {"id": 1, "title": "Test Book Alpha", "price_chf": 12.5},
+    {"id": 2, "title": "Test Book Beta", "price_chf": 18.0},
+    {"id": 3, "title": "Test Book Tomorrow", "price_chf": 24.9}
+  ]
+}

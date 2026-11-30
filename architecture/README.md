@@ -28,7 +28,7 @@ A **scraper** reads a document and extracts selected fields using rules for a re
 
 ![Following the next link discovers two listing pages. Each page yields three book cards. The six cards contain five distinct books.](../figures/crawl-and-extract.svg)
 
-**Check the distinction.** Open the two catalogue pages and locate the book *Data Paths* on each. Its detail link is identical in both appearances. Counting visited listing URLs gives **2 pages**. Counting product cards gives **6 appearances**. Counting distinct book links gives **5 books**. Each number answers a different question. [First page](../data/teaching/books/page-1.html) · [Second page](../data/teaching/books/page-2.html) · [Static scraping demo](../demos/static-html/README.md)
+**Check the distinction.** Open the two catalogue pages and locate the book *Data Paths* on each. Its detail link is identical in both appearances. Counting visited listing URLs gives **2 pages**. Counting product cards gives **6 appearances**. Counting distinct book links gives **5 books**. Each number answers a different question. [First page](../data/teaching/books/page-1.html) · [Second page](../data/teaching/books/page-2.html) · [Demo 03 · Static scraping](../demos/03-static-html/README.md)
 
 ## Access and reuse
 
@@ -52,7 +52,7 @@ A browser adds a user interface, a browser engine coordinating navigation, netwo
 
 ![Network response, DOM, rendering and browser automation](../figures/browser.svg)
 
-**Example.** In the dynamic catalogue the original table body is empty. Once JavaScript runs, the browser displays three rows. Open **Network → Response** to inspect what arrived and **Elements** to see the current DOM. A row count at one of these stages tells you little about the other. [Dynamic scraping demo](../demos/dynamic-html/README.md)
+**Example.** In the dynamic catalogue the original table body is empty. Once JavaScript runs, the browser displays three rows. Open **Network → Response** to inspect what arrived and **Elements** to see the current DOM. A row count at one of these stages tells you little about the other. [Demo 04 · Dynamic scraping](../demos/04-dynamic-html/README.md)
 
 ## HTML, selectors and discovery
 
@@ -147,7 +147,7 @@ First inspect the response and identify the fields your question requires. If th
 
 A site built with React or Vue can still deliver the relevant data in its initial HTML. A later request, sometimes called AJAX, may also deliver JSON. Inspect the evidence before deciding to automate a browser. If the required interaction is part of a financial product screener, for example, an authorised Selenium run can select a filter and wait for the holdings table to update. [Beautiful Soup documentation](https://beautiful-soup-4.readthedocs.io/en/latest/) · [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/)
 
-**Try both decisions.** The static book fixture exposes the first book’s price in the response. For the dynamic exercise, count rendered table rows across the “Load more” action. Expect **0** rows in the original table body, **3** after the initial render and **6** after the click. Record which observation justifies each tool choice. [Static catalogue](../demos/static-html/README.md) · [Dynamic catalogue](../demos/dynamic-html/README.md)
+**Try both decisions.** The static book fixture exposes the first book’s price in the response. For the dynamic exercise, count rendered table rows across the “Load more” action. Expect **0** rows in the original table body, **3** after the initial render and **6** after the click. Record which observation justifies each tool choice. [Demo 03 · Static catalogue](../demos/03-static-html/README.md) · [Demo 04 · Dynamic catalogue](../demos/04-dynamic-html/README.md)
 
 ## An architecture for a recurring job
 

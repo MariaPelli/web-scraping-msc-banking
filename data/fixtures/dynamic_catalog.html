@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Dynamic setup catalogue</title></head>
+<body>
+  <h1>Dynamic setup catalogue</h1>
+  <p>Synthetic records. JavaScript inserts the table rows after a short delay.</p>
+  <p id="status" role="status">Preparing records …</p>
+  <table id="catalog" data-synthetic="true">
+    <thead><tr><th>ID</th><th>Title</th><th>Price (CHF)</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <script>
+    const records = [
+      {id: 1, title: "Test Book Alpha", price_chf: 12.5},
+      {id: 2, title: "Test Book Beta", price_chf: 18.0},
+      {id: 3, title: "Test Book Tomorrow", price_chf: 24.9}
+    ];
+    window.setTimeout(() => {
+      const body = document.querySelector("#catalog tbody");
+      for (const record of records) {
+        const row = document.createElement("tr");
+        for (const [cssClass, value] of [
+          ["id", record.id], ["title", record.title], ["price", record.price_chf.toFixed(2)]
+        ]) {
+          const cell = document.createElement("td");
+          cell.className = cssClass;
+          cell.textContent = String(value);
+          row.appendChild(cell);
+        }
+        body.appendChild(row);
+      }
+      document.querySelector("#status").textContent = "Loaded three records";
+    }, 400);
+  </script>
+</body>
+</html>
