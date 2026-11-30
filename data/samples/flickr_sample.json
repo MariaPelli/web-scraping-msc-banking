@@ -1,0 +1,38 @@
+{
+  "_sample_metadata": {
+    "synthetic": true,
+    "notice": "Synthetic workshop data. The envelope is course metadata. The payload follows the provider format."
+  },
+  "payload": {
+    "photos": {
+      "page": 1,
+      "pages": 1,
+      "perpage": 5,
+      "total": "3",
+      "photo": [
+        {
+          "id": "sample-001",
+          "owner": "sample-owner-001",
+          "title": "Synthetic photo sample-001",
+          "ispublic": 1,
+          "license": "0"
+        },
+        {
+          "id": "sample-002",
+          "owner": "sample-owner-002",
+          "title": "Synthetic photo sample-002",
+          "ispublic": 1,
+          "license": "0"
+        },
+        {
+          "id": "sample-003",
+          "owner": "sample-owner-001",
+          "title": "Synthetic photo sample-003",
+          "ispublic": 1,
+          "license": "0"
+        }
+      ]
+    },
+    "stat": "ok"
+  }
+}

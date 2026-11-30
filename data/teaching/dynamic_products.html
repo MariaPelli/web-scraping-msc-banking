@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synthetic product catalogue – Webscraping</title>
+  <style>
+    body {font-family: system-ui, sans-serif; color:#173046; background:#f1f5f7; max-width:960px; margin:40px auto; padding:0 24px;}
+    h1 {margin-bottom:8px;} .note {background:#d9ecf1; padding:16px; border-left:4px solid #176a7a;}
+    table {border-collapse:collapse; width:100%; background:white; margin:24px 0;}
+    td,th {text-align:left; padding:14px; border-bottom:1px solid #d9e2e8;} th{background:#173046; color:white;}
+    button {padding:12px 24px; background:#176a7a; color:white; border:0; border-radius:4px; cursor:pointer;}
+    button:disabled {background:#738797;cursor:default;} #status {font-weight:600;}
+  </style>
+</head>
+<body>
+  <h1>Product catalogue</h1>
+  <p class="note">All products and prices are synthetic.
+    JavaScript creates the product rows.</p>
+  <p id="status" aria-live="polite">Loading data …</p>
+  <table id="products" data-total="6" data-mode="synthetic">
+    <thead><tr><th>ID</th><th>Product</th><th>Category</th><th>Price (CHF)</th><th>Available</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <button id="load-more" type="button" disabled>Load more products</button>
+  <p>Compare page source with the DOM in developer tools.</p>
+  <script>
+    // The offline fixture embeds the data.
+    // A live page could request these data from an API.
+    const products = [
+      {id:"P101", name:"Adapter", category:"Accessories", price:29.90, available:true},
+      {id:"P102", name:"Sensor", category:"Instruments", price:39.00, available:true},
+      {id:"P103", name:"Cable", category:"Accessories", price:9.50, available:true},
+      {id:"P104", name:"Hub", category:"Accessories", price:49.00, available:false},
+      {id:"P105", name:"Switch", category:"Controls", price:24.50, available:true},
+      {id:"P106", name:"Lamp", category:"Lighting", price:19.00, available:false}
+    ];
+    const body = document.querySelector("#products tbody");
+    const button = document.querySelector("#load-more");
+    const status = document.querySelector("#status");
+    let shown = 0;
+    function appendBatch() {
+      products.slice(shown, shown + 3).forEach(p => {
+        const row = document.createElement("tr");
+        row.dataset.id = p.id;
+        row.dataset.available = String(p.available);
+        for (const [className, text] of [
+          ["id",p.id], ["name",p.name], ["category",p.category],
+          ["price",p.price.toFixed(2)], ["available",p.available ? "Yes" : "No"]
+        ]) {
+          const cell = document.createElement("td");
+          cell.className = className;
+          cell.textContent = text;
+          row.appendChild(cell);
+        }
+        body.appendChild(row);
+      });
+      shown = body.rows.length;
+      status.textContent = `${shown} of ${products.length} products loaded`;
+      button.disabled = shown >= products.length;
+      if (button.disabled) button.textContent = "All products loaded";
+    }
+    button.addEventListener("click", () => {
+      button.disabled = true;
+      status.textContent = "Loading more products …";
+      setTimeout(appendBatch, 450);
+    });
+    setTimeout(appendBatch, 300);
+  </script>
+</body>
+</html>
