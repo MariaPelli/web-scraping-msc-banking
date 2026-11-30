@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="241" viewBox="0 0 865 241" role="img" aria-labelledby="title desc"><title id="title">Document tree of the smart-home example</title><desc id="desc">The html element has a head and a body. The head contains a title, metadata and a script reference. The body contains two divs with text and a button.</desc>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#425c69"/></marker></defs>
+<rect width="865" height="241" rx="10" fill="white"/>
+<rect x="20" y="98" width="108" height="46" rx="7" fill="white" stroke="#425c69" stroke-width="1.6"/>
+<text x="74.0" y="127.0" text-anchor="middle" fill="#425c69" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700">html</text>
+<path d="M128 121 H160 V59 H197" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M160 121 V179 H197" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="199" y="34" width="98" height="50" rx="7" fill="#edf4fa" stroke="#225b83" stroke-width="1.6"/>
+<text x="248.0" y="65.0" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700">head</text>
+<rect x="199" y="154" width="98" height="50" rx="7" fill="#e9f5ef" stroke="#126657" stroke-width="1.6"/>
+<text x="248.0" y="185.0" text-anchor="middle" fill="#126657" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700">body</text>
+<path d="M297 59 H328" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round"/>
+<path d="M328 59 V31 H357" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="369" y="37" text-anchor="start" fill="#225b83" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">title</text>
+<path d="M328 59 V66 H357" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="369" y="72" text-anchor="start" fill="#225b83" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">meta ×2</text>
+<path d="M328 59 V101 H357" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="369" y="107" text-anchor="start" fill="#225b83" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">script</text>
+<path d="M297 179 H328" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round"/>
+<path d="M328 179 V152 H357" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="369" y="158" text-anchor="start" fill="#126657" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">div</text>
+<path d="M328 179 V187 H357" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="369" y="193" text-anchor="start" fill="#126657" font-family="DejaVu Sans Mono, monospace" font-size="17" font-weight="700">div</text>
+<path d="M453 31 H488" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="501" y="37" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">IKEA Smart Home</text>
+<path d="M453 66 H488" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="501" y="72" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">Character encoding and keywords</text>
+<path d="M453 101 H488" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="501" y="107" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">Reference to controls.js</text>
+<path d="M453 152 H488" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="501" y="158" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">Introduction text</text>
+<path d="M453 187 H488" fill="none" stroke="#425c69" stroke-width="2" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="501" y="193" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400">button  →  Show products</text>
+</svg>

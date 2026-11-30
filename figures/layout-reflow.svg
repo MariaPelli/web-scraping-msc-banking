@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="296" viewBox="0 0 906 296" role="img" aria-labelledby="title desc"><title id="title">Page regions and nested percentage widths</title><desc id="desc">A page can have a header, navigation, content, sidebar and footer. In a containing block of 800 CSS pixels, a 50-percent div is 400 pixels wide. Its own 50-percent child is 200 pixels wide.</desc>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#425c69"/></marker></defs>
+<rect width="906" height="296" rx="10" fill="white"/>
+<text x="16" y="32" text-anchor="start" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700">Page regions</text>
+<rect x="16" y="52" width="305" height="39" rx="7" fill="#edf4fa" stroke="#225b83" stroke-width="1.6"/>
+<text x="168.5" y="77.5" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Header</text>
+<rect x="16" y="96" width="305" height="33" rx="7" fill="#edf4fa" stroke="#225b83" stroke-width="1.6"/>
+<text x="168.5" y="118.5" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Navigation</text>
+<rect x="16" y="135" width="192" height="80" rx="7" fill="white" stroke="#225b83" stroke-width="1.6"/>
+<text x="112.0" y="181.0" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Main content</text>
+<rect x="214" y="135" width="107" height="80" rx="7" fill="white" stroke="#225b83" stroke-width="1.6"/>
+<text x="267.5" y="181.0" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Sidebar</text>
+<rect x="16" y="221" width="305" height="38" rx="7" fill="#edf4fa" stroke="#225b83" stroke-width="1.6"/>
+<text x="168.5" y="246.0" text-anchor="middle" fill="#225b83" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Footer</text>
+<text x="351" y="32" text-anchor="start" fill="#126657" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700">Nested widths</text>
+<rect x="353" y="52" width="534" height="207" rx="3" fill="#f6f8fa" stroke="#a7bbc4" stroke-width="1.6"/>
+<text x="365" y="78" text-anchor="start" fill="#143247" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700">Containing block · 800 CSS px</text>
+<rect x="353" y="96" width="267" height="136" rx="2" fill="#e9f5ef" stroke="#126657" stroke-width="1.6"/>
+<text x="363" y="121" text-anchor="start" fill="#126657" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Outer div · 400 px</text>
+<rect x="353" y="138" width="133.5" height="67" rx="2" fill="#fcf2dd" stroke="#86551b" stroke-width="1.6"/>
+<text x="363" y="167" text-anchor="start" fill="#86551b" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">Inner div</text>
+<text x="363" y="190" text-anchor="start" fill="#86551b" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400">200 px</text>
+<text x="634" y="139" text-anchor="start" fill="#126657" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400">50% of 800 = 400</text>
+<text x="634" y="165" text-anchor="start" fill="#86551b" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400">50% of 400 = 200</text>
+<text x="352" y="284" text-anchor="start" fill="#425c69" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400">Widths are proportional. Heights are illustrative.</text>
+</svg>
